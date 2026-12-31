@@ -209,7 +209,7 @@ permalink: /research/
 
     <div class="section-heading">
       
-      <h2 id="talks">Selected Talks</h2>
+      <h2 id="talks">Invited Talks</h2>
     </div>
 
     <div class="talk-list">
