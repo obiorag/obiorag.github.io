@@ -1,151 +1,85 @@
 ---
 layout: academic
-title: Experiences
+title: Experience
 permalink: /experiences/
 ---
-<!-- Heading Grid -->
-<div>
-  <h1>Experiences</h1>
-  <p>A timeline of research, industry engineering, and academic instruction.</p>
-</div>
+<style>
+.experience .appointment { margin: 1.25em 0; }
+.experience h3 { margin: 0; font-size: 1em; font-weight: bold; line-height: 1.45; }
+.experience .role { font-style: italic; margin: .1em 0 .25em; }
+.experience .entry { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 0 1em; margin: .55em 0; }
+.experience .appointment .entry { margin: 0; }
+.experience .date { font-size: .9em; color: #595959; white-space: nowrap; }
+.experience .group { margin: 1em 0 .3em; font-style: italic; }
+.experience .project { margin-bottom: .9em; }
+.experience .project .entry { margin-bottom: 0; }
+.experience .teaching { margin-top: 1.6em; }
+.experience summary { cursor: pointer; color: #006c91; }
+.experience summary:hover { text-decoration: underline; }
+.experience #instruction { scroll-margin-top: 1em; }
+</style>
 
-
-
-<!-- Section 1: Employment & Research -->
-<div class="section-title">
-   Employment & Research
-</div>
-
-<div class="timeline">
-  
-  <div class="timeline-item">
-    <div class="timeline-header">
-      <div class="timeline-title"><span class="timeline-org">Purdue University</span> &mdash; Graduate Research Assistant</div>
-      <div class="timeline-date">2023 – 2024, 2025 – Present</div>
+<div class="experience">
+  <h1>Experience</h1>
+  <h2>Research and professional appointments</h2>
+  <div class="appointment">
+    <div class="entry">
+      <h3><a href="https://www.math.purdue.edu/">Purdue University</a></h3>
+      <span class="date">2023–2024, 2025–present</span>
     </div>
+    <div class="role">Graduate Research Assistant</div>
+    <p>I develop qualitative methods for reconstructing defects in thin elastic plates from measurements of scattered flexural waves.</p>
   </div>
-
-  <div class="timeline-item">
-    <div class="timeline-header">
-      <div class="timeline-title"><span class="timeline-org">MIT Lincoln Laboratory</span> &mdash; Summer Research Intern</div>
-      <div class="timeline-date">May 2023 – Oct 2023</div>
+  <div class="appointment">
+    <div class="entry">
+      <h3><a href="https://www.ll.mit.edu/">MIT Lincoln Laboratory</a></h3>
+      <span class="date">May–October 2023</span>
     </div>
-    <div>Group 36 &middot; Integrated Missile Defense Technology</div>
+    <div class="role">Summer Research Intern · Group 36, Integrated Missile Defense Technology</div>
+    <p>I studied how to reconstruct radar images from limited measurements using compressive sensing.</p>
   </div>
-
-  <div class="timeline-item">
-    <div class="timeline-header">
-      <div class="timeline-title"><span class="timeline-org">MIT Lincoln Laboratory</span> &mdash; Summer Research Intern</div>
-      <div class="timeline-date">May 2022 – Aug 2022</div>
+  <div class="appointment">
+    <div class="entry">
+      <h3><a href="https://www.ll.mit.edu/">MIT Lincoln Laboratory</a></h3>
+      <span class="date">May–August 2022</span>
     </div>
-    <div>Group 37 &middot; Advanced Undersea Systems & Technology</div>
+    <div class="role">Summer Research Intern · Group 37, Advanced Undersea Systems &amp; Technology</div>
+    <p>I investigated methods for estimating spatial coherence parameters from sonar data.</p>
   </div>
-
-  <div class="timeline-item">
-    <div class="timeline-header">
-      <div class="timeline-title"><span class="timeline-org">NJIT</span> &mdash; Research Assistant & Graduate Researcher</div>
-      <div class="timeline-date">July 2020 – May 2021</div>
+  <div class="appointment">
+    <div class="entry">
+      <h3><a href="https://www.njit.edu/">New Jersey Institute of Technology</a></h3>
+      <span class="date">July 2020–May 2021</span>
     </div>
+    <div class="role">Research Assistant &amp; Graduate Researcher</div>
+    <p>I explored finite element methods for modeling underwater sound propagation, with applications to seabed mapping.</p>
   </div>
-
-  <div class="timeline-item">
-    <div class="timeline-header">
-      <div class="timeline-title"><span class="timeline-org">Accel Learning</span> &mdash; Mathematics Instructor</div>
-      <div class="timeline-date">Sep 2020 – Dec 2020</div>
-    </div>
+  <h2 id="instruction">Mentoring and academic service</h2>
+  <h3>Purdue Mathematics Directed Reading Program</h3>
+  <div class="project">
+    <div class="entry"><em>Markov Chains</em><span class="date">Spring 2026</span></div>
+    <div>Mentee: Caleb Dai</div>
   </div>
-
-  <div class="timeline-item">
-    <div class="timeline-header">
-      <div class="timeline-title"><span class="timeline-org">Mathnasium</span> &mdash; Mathematics Instructor & Tutor</div>
-      <div class="timeline-date">Sep 2018 – Jan 2019</div>
-    </div>
+  <div class="project">
+    <div class="entry"><em>Computational Topology</em><span class="date">Spring 2025</span></div>
+    <div>Mentee: Aaron Kim</div>
   </div>
-
-</div>
-
-<!-- Section 2: Teaching & Mentoring -->
-<div class="section-title" id="instruction">
-   Teaching & Mentoring
-</div>
-
-<div class="teaching-container">
-
-  <!-- Instructor Card -->
-  <div class="teaching-card instructor">
-    <div class="card-role">Instructor of Record</div>
-    <div class="course-list">
-      <div class="course-item">
-        <div class="course-info">
-          <span class="course-code">MA 16020</span>
-          <span class="course-name">Applied Calculus II</span>
-        </div>
-        <span class="course-term">Fall 2025</span>
-      </div>
-    </div>
-  </div>
-
-  <!-- TA Card -->
-  <div class="teaching-card ta">
-    <div class="card-role">Graduate Teaching Assistant</div>
-    <div class="course-list">
-      
-      <div class="course-item">
-        <div class="course-info">
-          <span class="course-code">MA 511</span>
-          <span class="course-name">Linear Algebra</span>
-        </div>
-        <span class="course-term">Spring 2023</span>
-      </div>
-
-      <div class="course-item">
-        <div class="course-info">
-          <span class="course-code">MA 251</span>
-          <span class="course-name">Multivariable Calculus</span>
-        </div>
-        <span class="course-term">Fall 2022</span>
-      </div>
-
-      <div class="course-item">
-        <div class="course-info">
-          <span class="course-code">MA 162</span>
-          <span class="course-name">Calculus II</span>
-        </div>
-        <span class="course-term">Spring 2022</span>
-      </div>
-
-      <div class="course-item">
-        <div class="course-info">
-          <span class="course-code">MA 161</span>
-          <span class="course-name">Calculus I</span>
-        </div>
-        <span class="course-term">Fall 2021</span>
-      </div>
-
-    </div>
-  </div>
-
-  <!-- Mentoring Card -->
-  <div class="teaching-card mentoring">
-    <div class="card-role">Mentoring & Academic Service</div>
-    <div class="course-list">
-      
-      <div class="course-item">
-        <div>
-          <div class="course-code">Purdue Math Directed Reading Program</div>
-          <div class="mentor-project">Project Focus: Computational Topology</div>
-        </div>
-        <span class="course-term">Spring 2025</span>
-      </div>
-
-      <div class="course-item">
-        <div class="course-info">
-          <span class="course-code">AMC / AIME Examination Mentoring</span>
-        </div>
-        <span class="course-term">2020</span>
-      </div>
-
-    </div>
-  </div>
-
+  <div class="entry"><span>AMC/AIME Examination Mentor</span><span class="date">2020</span></div>
+  <h3 class="service" style="margin-top:1.25em">Departmental service at Purdue</h3>
+  <div class="entry"><span>Graduate Representative, Department of Mathematics</span><span class="date">2025–2026</span></div>
+  <div class="entry"><span>Founder, Purdue Math History Seminar</span></div>
+  <details class="teaching">
+    <summary>Teaching experience</summary>
+    <div class="group">Instructor of Record · Purdue University</div>
+    <div class="entry"><a href="/teaching/">MA 16020 · Applied Calculus II</a><span class="date">Fall 2025</span></div>
+    <div class="group">Graduate Teaching Assistant · Purdue University</div>
+    <div class="entry"><span>MA 511 · Linear Algebra</span><span class="date">Spring 2023</span></div>
+    <div class="entry"><span>MA 251 · Multivariable Calculus</span><span class="date">Fall 2022</span></div>
+    <div class="entry"><span>MA 162 · Calculus II</span><span class="date">Spring 2022</span></div>
+    <div class="entry"><span>MA 161 · Calculus I</span><span class="date">Fall 2021</span></div>
+    <div class="group">Additional teaching</div>
+    <div class="entry"><span>Accel Learning · Mathematics Instructor</span><span class="date">September–December 2020</span></div>
+    <div class="entry"><span>Mathnasium · Mathematics Instructor &amp; Tutor</span><span class="date">September 2018–January 2019</span></div>
+  </details>
+  <p style="margin-top:1em"><a href="/teaching/">Applied Calculus II course materials →</a></p>
 </div>
