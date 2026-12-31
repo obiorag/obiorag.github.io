@@ -23,7 +23,7 @@ html[data-theme=dark] .history :is(time,summary) {color:#87cfea}
 <p><em>Who gets to write mathematics, and who gets to read it?</em></p>
 <p>I studied mathematics and philosophy at Rutgers. One of my favorite ways into the history of mathematics is to ask where people encountered it. In a textbook, of course. But what about on the walls of a shrine in Japan?</p>
 <h2>Four talks at Purdue</h2>
-<p>I founded the Purdue Math History Seminar and later co-organized it with <a href="https://www.math.purdue.edu/~jcumberb/">James Cumberbatch</a>. Here are four of my talks, each paired with a question to explore.</p>
+<p>I founded the Purdue Math History Seminar and later co-organized it with <a href="https://www.math.purdue.edu/~jcumberb/">James Cumberbatch</a>. During the 2025–2026 academic year, I co-organized the seminar with Stanley Gao. Here are four of my talks, each paired with a question to explore.</p>
 <article>
 <time>2022</time>
 <div>
