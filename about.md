@@ -87,7 +87,7 @@ html[data-theme=dark] .history :is(time,summary) {color:#87cfea}
 <figcaption><small>Adapted from <a href="https://www.cut-the-knot.org/pythagoras/TangentCirclesSangaku.shtml">Three Tangent Circles Sangaku</a>, a problem recorded on an 1892 tablet.</small></figcaption>
 </figure>
 <h2>Elsewhere</h2>
-<p>Outside mathematics, I enjoy writing poetry, jogging, and reading about the history and philosophy of science.</p>
+<p>Outside mathematics, I enjoy creative writing (spoken word and poetry), art appreciation, travel and reading about the history and philosophy of science & technology, and continental and eastern philosophy.</p>
 <details>
 <summary>Education and contact information</summary>
 <section class="education">
