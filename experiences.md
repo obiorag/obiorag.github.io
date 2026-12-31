@@ -1,178 +1,19 @@
 ---
-layout: page
-title: ""
+layout: academic
+title: Experiences
 permalink: /experiences/
-author_profile: true
-classes: wide
 ---
-
 <!-- Heading Grid -->
-<div style="max-width: 900px; margin: auto; padding-bottom: 1rem;">
-  <h1 style="margin-bottom: 0.2rem; font-size: 2.2rem; font-weight: 700; color: #222;">Experiences</h1>
-  <p style="color: #666; margin-top: 0; font-size: 1.05rem;">A timeline of research, industry engineering, and academic instruction.</p>
+<div>
+  <h1>Experiences</h1>
+  <p>A timeline of research, industry engineering, and academic instruction.</p>
 </div>
 
-<style>
-/* Modern Timeline Layout */
-.timeline {
-  max-width: 900px;
-  margin: 1.5rem auto 3.5rem auto;
-  position: relative;
-  padding-left: 1.5rem;
-  border-left: 2px solid #ebeeef;
-}
 
-.timeline-item {
-  position: relative;
-  margin-bottom: 2rem;
-}
-
-.timeline-item::before {
-  content: "";
-  position: absolute;
-  left: calc(-1.5rem - 6px);
-  top: 0.35rem;
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-  background: #007BA7;
-  border: 2px solid #fff;
-  box-shadow: 0 0 0 2px rgba(0, 123, 167, 0.25);
-}
-
-.timeline-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-}
-
-.timeline-title {
-  font-size: 1.05rem;
-  font-weight: 600;
-  color: #222;
-  margin: 0;
-}
-
-.timeline-date {
-  font-size: 0.88rem;
-  color: #666;
-  font-weight: 500;
-  white-space: normal;
-}
-
-.timeline-org {
-  color: #007BA7;
-  font-weight: 600;
-}
-
-/* Teaching & Mentoring Clean Layout */
-.section-title {
-  max-width: 900px;
-  margin: 3rem auto 1.5rem auto;
-  font-size: 1.4rem;
-  font-weight: 700;
-  color: #222;
-  border-bottom: 2px solid #f0f0f0;
-  padding-bottom: 0.4rem;
-}
-
-.teaching-container {
-  max-width: 900px;
-  margin: auto;
-  display: flex;
-  flex-direction: column;
-  gap: 1.5rem;
-}
-
-.teaching-card {
-  padding: 1.2rem 1.5rem;
-  border-radius: 8px;
-  background: #fafafa;
-  border: 1px solid #f0f0f0;
-}
-
-.teaching-card.instructor {
-  border-left: 4px solid #007BA7;
-  background: linear-gradient(to right, #f4fafd, #fafafa);
-}
-
-.teaching-card.ta {
-  border-left: 4px solid #555;
-}
-
-.teaching-card.mentoring {
-  border-left: 4px solid #aaa;
-}
-
-.card-role {
-  font-size: 1.05rem;
-  font-weight: 600;
-  color: #222;
-  margin-bottom: 0.8rem;
-}
-
-.course-list {
-  display: flex;
-  flex-direction: column;
-  gap: 0.75rem;
-}
-
-.course-item {
-  background: #fff;
-  padding: 0.75rem 1rem;
-  border-radius: 6px;
-  border: 1px solid #ebeeef;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-.course-info {
-  display: flex;
-  align-items: baseline;
-  gap: 0.5rem;
-}
-
-.course-code {
-  font-weight: 600;
-  color: #333;
-  font-size: 0.95rem;
-}
-
-.course-name {
-  font-size: 0.9rem;
-  color: #555;
-}
-
-.course-term {
-  font-size: 0.8rem;
-  font-weight: 500;
-  color: #666;
-  background: #f0f0f0;
-  padding: 0.2rem 0.5rem;
-  border-radius: 4px;
-}
-
-.mentor-project {
-  font-size: 0.88rem;
-  color: #666;
-  margin-top: 0.1rem;
-}
-
-@media (max-width: 600px) {
-  .timeline-header, .course-item {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 0.2rem;
-  }
-}
-</style>
 
 <!-- Section 1: Employment & Research -->
 <div class="section-title">
-  <i class="fas fa-briefcase" style="color: #007BA7; margin-right: 0.3rem;"></i> Employment & Research
+   Employment & Research
 </div>
 
 <div class="timeline">
@@ -189,7 +30,7 @@ classes: wide
       <div class="timeline-title"><span class="timeline-org">MIT Lincoln Laboratory</span> &mdash; Summer Research Intern</div>
       <div class="timeline-date">May 2023 – Oct 2023</div>
     </div>
-    <div style="font-size: 0.88rem; color: #666; margin-top: 0.2rem;">Group 36 &middot; Integrated Missile Defense Technology</div>
+    <div>Group 36 &middot; Integrated Missile Defense Technology</div>
   </div>
 
   <div class="timeline-item">
@@ -197,7 +38,7 @@ classes: wide
       <div class="timeline-title"><span class="timeline-org">MIT Lincoln Laboratory</span> &mdash; Summer Research Intern</div>
       <div class="timeline-date">May 2022 – Aug 2022</div>
     </div>
-    <div style="font-size: 0.88rem; color: #666; margin-top: 0.2rem;">Group 37 &middot; Advanced Undersea Systems & Technology</div>
+    <div>Group 37 &middot; Advanced Undersea Systems & Technology</div>
   </div>
 
   <div class="timeline-item">
@@ -224,8 +65,8 @@ classes: wide
 </div>
 
 <!-- Section 2: Teaching & Mentoring -->
-<div class="section-title">
-  <i class="fas fa-graduation-cap" style="color: #555; margin-right: 0.3rem;"></i> Teaching & Mentoring
+<div class="section-title" id="instruction">
+   Teaching & Mentoring
 </div>
 
 <div class="teaching-container">
@@ -239,7 +80,7 @@ classes: wide
           <span class="course-code">MA 16020</span>
           <span class="course-name">Applied Calculus II</span>
         </div>
-        <span class="course-term" style="background: #e2f0f7; color: #007BA7;">Fall 2025</span>
+        <span class="course-term">Fall 2025</span>
       </div>
     </div>
   </div>
@@ -308,4 +149,3 @@ classes: wide
   </div>
 
 </div>
-
