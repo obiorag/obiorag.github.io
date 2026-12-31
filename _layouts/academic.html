@@ -5,10 +5,60 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ page.title }} · General Ozochiawaeze</title>
 <link rel="stylesheet" href="/css/academic.css">
+<script>
+try {
+  if (localStorage.getItem('academic-theme') === 'dark')
+    document.documentElement.dataset.theme = 'dark';
+} catch {}
+</script>
+<style>
+.masthead { display:flex; align-items:center; justify-content:space-between; gap:.35rem; }
+#theme { background:none; border:0; border-radius:50%; color:#006c91; cursor:pointer; padding:10px; flex:none; }
+#theme:hover { background:rgba(120,150,175,.16); }
+#theme:focus-visible { outline:2px solid currentColor; }
+#theme svg { display:block; }
+#theme .sun, html[data-theme=dark] #theme .moon { display:none; }
+html[data-theme=dark] #theme .sun { display:block; }
+@media screen {
+  html[data-theme=dark] { color-scheme:dark; background:#161b22; }
+  html[data-theme=dark] body { background:#161b22; color:#edece8; }
+  html[data-theme=dark] :is(a, #theme, .experience summary) { color:#87cfea; }
+  html[data-theme=dark] .name { color:#f6f4ee; }
+  html[data-theme=dark] :is(footer, .experience .date, .pub-number, .pub-meta, .note-author, .talk-date, .timeline-date, .course-term, .keywords, .talk-location, .talk-detail) { color:#bfc8d2; }
+  html[data-theme=dark] :is(header,footer,hr) { border-color:#404b57; }
+}
+@media print { #theme { display:none; } }
+</style>
 </head>
 <body>
 <header>
+<div class="masthead">
 <a class="name" href="/">General Ozochiawaeze</a>
+<button id="theme" type="button" hidden aria-label="Dark mode" aria-pressed="false">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" aria-hidden="true">
+<path class="moon" d="M21 13A9 9 0 0 1 11 3a7.6 7.6 0 0 0 10 10Z"/>
+<g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g>
+</svg>
+</button>
+</div>
+<script>
+(() => {
+  const root = document.documentElement;
+  const button = document.getElementById('theme');
+  function update() {
+    const dark = root.dataset.theme === 'dark';
+    button.setAttribute('aria-pressed', String(dark));
+    button.title = dark ? 'Switch to light mode' : 'Switch to dark mode';
+  }
+  button.addEventListener('click', () => {
+    root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    update();
+    try { localStorage.setItem('academic-theme', root.dataset.theme); } catch {}
+  });
+  update();
+  button.hidden = false;
+})();
+</script>
 <nav aria-label="Main">
 <a href="/">Home</a>
 <a href="/research/">Research</a>
